@@ -1,0 +1,10 @@
+# CRPD 数据集配置（YOLOv8 训练用）
+# 使用前请先运行: python crpd_to_yolo.py --data_dir <CRPD目录> --output_dir <输出目录>
+
+path: D:/CRPD/yolo_format   # 修改为你的 YOLO 格式数据目录
+train: images/train
+val: images/val
+
+# 类别（目前只检测车牌一类）
+names:
+  0: license_plate

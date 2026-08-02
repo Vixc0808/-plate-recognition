@@ -1,0 +1,10 @@
+__pycache__/
+pipeline_results/
+camera_captures/
+*.mp4
+*.torrent
+plate_ocr_best.pth
+runs/detect/train-*/
+runs/detect/train*/
+runs/detect/plate_blue_green_v*/
+!runs/detect/plate_blue_green_v3/weights/best.pt
